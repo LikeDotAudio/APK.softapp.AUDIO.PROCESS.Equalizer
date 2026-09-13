@@ -1,0 +1,13 @@
+{
+  "id": "Equalizer",
+  "name": "Parametric Equalizer",
+  "icon": "\ud83c\udf9a\ufe0f",
+  "group": "Pipeline",
+  "subGroup": "01 \u00b7 Event",
+  "kind": "web",
+  "class": "execution",
+  "description": "EVENT: EQUALIZER \u2014 multi-band parametric EQ DSP engine (oaEq), bell/shelf/pass filters & real-time spectrum analyzer bridge.",
+  "topic": "APK.audio/Gui/Display/Equalizer",
+  "autostart": false,
+  "app": "APK:Softapps/AUDIO.Equalizer/index.html"
+}

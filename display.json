@@ -9,5 +9,5 @@
   "description": "EVENT: EQUALIZER \u2014 multi-band parametric EQ DSP engine (oaEq), bell/shelf/pass filters & real-time spectrum analyzer bridge.",
   "topic": "APK.audio/Gui/Display/Equalizer",
   "autostart": false,
-  "app": "APK:Softapps/AUDIO.Equalizer/index.html"
+  "app": "APK:Softapps/AUDIO.PROCESS.Equalizer/index.html"
 }

@@ -4,11 +4,8 @@
   "icon": "🎚️",
   "group": "Pipeline",
   "subGroup": "01 · Event",
-  "kind": "web",
-  "class": "execution",
-  "description": "EVENT: EQUALIZER — PLACEHOLDER: no interface or engine in this repo yet, and its page says so. The parametric EQ runs today inside AUDIO.Sampler (AUDIO.Sampler/libControl/Effects/Equalizer/oaEq.js).",
-  "autostart": false,
-  "app": "APK:Softapps/AUDIO/AUDIO.PROCESS.Equalizer/index.html",
+  "route": "#/equalizer",
+  "description": "EVENT: EQUALIZER — a launcher entry for the desk window Parametric EQ (route #/equalizer): the parametric channel EQ runs in AUDIO.Sampler (AUDIO.Sampler/libControl/Effects/Equalizer/oaEq.js). This folder holds no engine and publishes nothing; opening the tile opens that window (launcher pointer, PLAN-3415.01 convention).",
   "entry": "index.html",
   "tech": "web"
 }
